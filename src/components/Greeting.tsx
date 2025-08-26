@@ -1,11 +1,8 @@
-import React from "react";
-
-interface GreetingProps {
+type GreetingsProps = {
   name: string;
+};
+function Greetings({ name }: GreetingsProps) {
+  return <div>Greetings {name}</div>;
 }
 
-const Greeting: React.FC<GreetingProps> = ({ name }) => {
-  return <h1>Hello, {name}!</h1>;
-};
-
-export default Greeting;
+export default Greetings;
